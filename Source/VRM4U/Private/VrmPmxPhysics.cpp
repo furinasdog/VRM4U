@@ -1,4 +1,4 @@
-// Released under the MIT License; see the VRM4U LICENSE.
+// SPDX-License-Identifier: LicenseRef-MITNC-1.0
 #include "VrmPmxPhysics.h"
 #include "VrmPmxPhysicsData.h"
 #include "ReferenceSkeleton.h"

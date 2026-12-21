@@ -1,3 +1,4 @@
+// Original fork changes by furinasdog: MITNC-1.0. See LICENSE.
 // Adapted from Unity MMD Tools MMDBoneTransform.BoneMath, MIT.
 // Copyright (c) 2025-present Candidum Games. See LICENSE_UMT.
 // https://github.com/CandidumGames/UnityMMDTools

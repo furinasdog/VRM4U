@@ -11,6 +11,7 @@ git clone --branch honkai-rendering/ue5.8 https://github.com/furinasdog/VRM4U.gi
 应用仓库已固定子模块版本，请使用宿主的 `git submodule update --init --recursive`，不要另外覆盖插件。不要用上游 Release DLL 替换本 fork 配套的 Assimp DLL/导入库。可选源码重建和原生物理依赖见 [适配与构建说明](HONKAI_RENDERING.md)；运行应用请下载 [HonkaiVTuber](https://github.com/furinasdog/HonkaiVTuber/releases/tag/v0.1.0)。
 
 - [贡献与验证](CONTRIBUTING.md)、[安全问题报告](SECURITY.md)、[社区行为准则](CODE_OF_CONDUCT.md)
+- 本分支中 furinasdog 的原创改动采用 [MITNC-1.0](LICENSE)。
 - 原始 [VRM4U MIT](LICENSE)、[Assimp BSD](LICENSE_assimp)、[Unity MMD Tools MIT](LICENSE_UMT) 许可保留各自归属。
 - 当前分支不包含上游示例角色；保留的历史提交可能包含历史示例资产。模型与贴图请按各自许可取得。
 
@@ -91,7 +92,8 @@ https://ruyo.github.io/VRM4U/10_detail/
 
 |||
 |----|----|
-|MIT|VRM4U|
+|[MIT](LICENSE)|VRM4U (upstream)|
+|[MITNC-1.0](LICENSE)|Original changes by furinasdog in this fork|
 |MIT|[RapidJSON](https://github.com/Tencent/rapidjson/)|
 |3-clause BSD-License|[assimp(orig)](https://github.com/assimp/assimp), [assimp(vrm4u fork)](https://github.com/ruyo/assimp)|
 
