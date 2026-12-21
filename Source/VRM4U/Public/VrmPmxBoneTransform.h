@@ -1,4 +1,4 @@
-// Released under the MIT License; see LICENSE_UMT and the VRM4U LICENSE.
+// Original fork changes: MITNC-1.0. Upstream portions: MIT. See LICENSE and LICENSE_UMT.
 #pragma once
 
 #include "CoreMinimal.h"

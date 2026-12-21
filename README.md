@@ -71,7 +71,8 @@ https://ruyo.github.io/VRM4U/10_detail/
 
 |||
 |----|----|
-|MIT|VRM4U|
+|[MIT](LICENSE)|VRM4U (upstream)|
+|[MITNC-1.0](LICENSE)|Original changes by furinasdog in this fork|
 |MIT|[RapidJSON](https://github.com/Tencent/rapidjson/)|
 |3-clause BSD-License|[assimp(orig)](https://github.com/assimp/assimp), [assimp(vrm4u fork)](https://github.com/ruyo/assimp)|
 

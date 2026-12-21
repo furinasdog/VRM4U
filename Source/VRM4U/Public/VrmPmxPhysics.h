@@ -1,4 +1,4 @@
-// Released under the MIT License; see the VRM4U LICENSE.
+// SPDX-License-Identifier: LicenseRef-MITNC-1.0
 #pragma once
 
 #include "CoreMinimal.h"

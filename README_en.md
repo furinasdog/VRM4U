@@ -50,7 +50,8 @@ Also it can load models on runtime.
 
 |||
 |----|----|
-|MIT|VRM4U|
+|[MIT](LICENSE)|VRM4U (upstream)|
+|[MITNC-1.0](LICENSE)|Original changes by furinasdog in this fork|
 |MIT|[JSON for Modern C++](https://github.com/nlohmann/json)|
 |3-clause BSD-License|[assimp](https://github.com/assimp/assimp), [assimp](https://github.com/ruyo/assimp)|
 

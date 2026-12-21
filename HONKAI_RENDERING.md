@@ -1,6 +1,6 @@
 # HonkaiRendering integration branch
 
-Based on upstream `ruyo/VRM4U` tag `v1.2026.10.17` (`7395b50e9aa50245c8677132d805e8a8eff10093`). This fork retains the upstream license and commit ancestry.
+Based on upstream `ruyo/VRM4U` tag `v1.2026.10.17` (`7395b50e9aa50245c8677132d805e8a8eff10093`). Upstream VRM4U code retains its MIT license. Only the original changes by furinasdog in this fork use [MIT + NO CLAUDE (MITNC-1.0)](LICENSE). Adapted Unity MMD Tools code retains its [MIT notice](LICENSE_UMT).
 
 The current integration tree excludes the upstream VRoid example characters, their textures/animations and dependent demonstration assets. Generic ImportDataSet and MaterialUtil resources remain available for runtime importing. Character packages and user-derived textures are supplied by the user and are not bundled. Upstream commit ancestry is retained; historical example assets are not rewritten out of Git history.
 
